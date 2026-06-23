@@ -1,0 +1,22 @@
+{
+  "name": "ble-hardware-controller",
+  "version": "1.0.0",
+  "description": "React Native BLE controller with device scan, connect, and hex log display",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "expo start",
+    "test": "jest",
+    "test:ci": "jest --ci --coverage",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/react": "^18.2.79",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "private": true
+}
